@@ -21,7 +21,6 @@ I'm a Pre-Engineering student currently learning Python as a side skill alongsid
 | Skill | Level |
 |-------|-------|
 | 🐍 Python | Beginner |
-| 🌐 HTML/CSS | Basics |
 | ⚙️ Git/GitHub | Learning |
 
 ---
