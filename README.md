@@ -1,40 +1,37 @@
 # Syed Ibrahim Hamza
 
-Pre-Engineering Student 🎓
+# Hey, I'm Syed Ibrahim Hamza 👋
+
+Pre-Engineering student who got curious about code and hasn't stopped since. I'm learning Python from scratch — no CS background, just tutorials, a lot of trial and error, and a growing list of small projects.
+
+I'm not chasing a perfect profile here. This is just where I keep track of what I'm building as I actually learn to code on my own instead of leaning on AI for everything.
 
 ---
 
-## 👤 About
+## 🧠 What I actually know right now
 
-I'm a Pre-Engineering student currently learning Python as a side skill alongside my studies. I started coding recently and I'm working on building my programming fundamentals.
+I've covered the core fundamentals: variables, data types, strings, conditionals, lists, tuples, dictionaries, sets, loops, functions, recursion, and the basics of OOP.
 
-- 🎓 Currently studying: Pre-Engineering (Intermediate)
-- 💻 Learning: Python basics
-- 🎯 Interest: Software Development
-- 📧 Email: ibrahimhamza1211@gmail.com
-- 🎮 Hobby: Gaming
+Knowing the theory and writing code independently are two different skills — I'm currently working on closing that gap by building projects without relying on AI to write the code for me.
 
----
-
-## 📊 Current Status
-
-| Skill | Level |
-|-------|-------|
-| 🐍 Python | Beginner |
-| ⚙️ Git/GitHub | Learning |
+| Area | Where I'm at |
+|---|---|
+| 🐍 Python fundamentals | Comfortable with the concepts, building independence in writing code |
+| ⚙️ Git & GitHub | Learning the workflow |
 
 ---
 
-## 🎯 Learning Goals
+## 🎯 What I'm working toward
 
-- Build a strong foundation in Python
-- Create small projects to practice
-- Learn a web framework in the future
-- Explore career opportunities in tech
+- Writing code on my own, start to finish, without defaulting to AI
+- Finishing more projects from my beginner-to-expert roadmap
+- Getting comfortable with a web framework down the line
+- Eventually figuring out where this fits into a real career in tech
 
 ---
 
-## 📫 Contact
+## 📫 Reach me
 
-- 📧 ibrahimhamza1211@gmail.com
+📧 ibrahimhamza1211@gmail.com
 
+If you're learning too and want to compare notes or just talk about what you're stuck on, feel free to reach out.
